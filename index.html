@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>starter-project</title>
+  </head>
+
+  <body
+    class="h-screen bg-background-body flex flex-col justify-center items-center p-7"
+  >
+    <main
+      class="bg-background-main flex-col w-[800px] h-[845px] rounded-2xl p-7 shadow-shadowMain"
+    >
+      <div
+        class="border-b-2 border-[#334155] flex justify-between pb-5 items-center mb-8"
+      >
+        <h1 class="text-text-orange font-bold text-3xl">Order History</h1>
+        <p class="text-text-gray text-sm">4 orders</p>
+      </div>
+      <section>
+        <div class="bg-bg-items border-border-100 w-full rounded-2xl h-40 py-5 px-5 ">
+          <div class="flex justify-between items-center mb-3.5">
+            <div>
+              <p class="text-text-white text-[16px] font-medium">
+                Order #12345
+              </p>
+              <p class="text-text-gray text-sm font-light">March 15, 2024</p>
+            </div>
+            <span
+              class="text-green text-sm font-medium bg-bg-greenLight px-2.5 py-1.5 rounded-2xl"
+            >
+              DELIVERED
+            </span>
+          </div>
+          <div class="flex justify-between items-center mb-7">
+            <div class="flex items-center gap-2.5" >
+              <img class="w-[60px] h-[60px] rounded-[10px]" src="public/photo-1484704849700-f032a568e944.jpeg" alt="shoes" />
+              <img class="w-[60px] h-[60px] rounded-[10px]"  src="public/photo-1496181133206-80ce9b88a853.jpeg" alt="shoes" />
+              <img class="w-[60px] h-[60px] rounded-[10px]"  src="public/photo-1505740420928-5e560c06d30e.jpeg" alt="shoes" />
+              <p class="text-text-white">3 items <span class="text-text-gray">  • </span> Total: $299.97</p>
+            </div>
+            <button class="text-text-white bg-orange py-2 px-5 rounded-[10px] hover:bg">View Details </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
