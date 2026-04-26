@@ -7,10 +7,10 @@
   </head>
 
   <body
-    class="h-screen bg-background-body flex flex-col justify-center items-center p-7"
+    class=" bg-background-body flex flex-col justify-center items-center p-7"
   >
     <main
-      class="bg-background-main flex-col w-[800px] h-[845px] rounded-2xl p-7 shadow-shadowMain"
+      class="bg-background-main flex-col w-[800px]  rounded-2xl p-7 shadow-shadowMain"
     >
       <div
         class="border-b-2 border-[#334155] flex justify-between pb-5 items-center mb-8"
@@ -19,7 +19,9 @@
         <p class="text-text-gray text-sm">4 orders</p>
       </div>
       <section>
-        <div class="bg-bg-items border-border-100 w-full rounded-2xl h-40 py-5 px-5 ">
+        <div
+          class="bg-bg-items border-[1px] border-border-100 w-full rounded-2xl h-40 py-5 px-5 hover:border-[1] hover:border-orange hover:duration-[0.2s] mb-4"
+        >
           <div class="flex justify-between items-center mb-3.5">
             <div>
               <p class="text-text-white text-[16px] font-medium">
@@ -34,13 +36,149 @@
             </span>
           </div>
           <div class="flex justify-between items-center mb-7">
-            <div class="flex items-center gap-2.5" >
-              <img class="w-[60px] h-[60px] rounded-[10px]" src="public/photo-1484704849700-f032a568e944.jpeg" alt="shoes" />
-              <img class="w-[60px] h-[60px] rounded-[10px]"  src="public/photo-1496181133206-80ce9b88a853.jpeg" alt="shoes" />
-              <img class="w-[60px] h-[60px] rounded-[10px]"  src="public/photo-1505740420928-5e560c06d30e.jpeg" alt="shoes" />
-              <p class="text-text-white">3 items <span class="text-text-gray">  • </span> Total: $299.97</p>
+            <div class="flex items-center gap-2.5">
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1484704849700-f032a568e944.jpeg"
+                alt="shoes"
+              />
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1496181133206-80ce9b88a853.jpeg"
+                alt="shoes"
+              />
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1505740420928-5e560c06d30e.jpeg"
+                alt="shoes"
+              />
+              <p class="text-text-grayLight">
+                3 items <span class="text-[#475569]"> • </span> Total: $299.97
+              </p>
             </div>
-            <button class="text-text-white bg-orange py-2 px-5 rounded-[10px] hover:bg">View Details </button>
+            <button
+              class="text-text-white bg-orange py-2 px-5 rounded-[10px] hover:bg-orangeDark cursor-pointer "
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="bg-bg-items border-[1px] border-border-100 w-full rounded-2xl h-40 py-5 px-5 hover:border-[1] hover:border-orange hover:duration-[0.2s] mb-4"
+        >
+          <div class="flex justify-between items-center mb-3.5">
+            <div>
+              <p class="text-text-white text-[16px] font-medium">
+                Order #12344
+              </p>
+              <p class="text-text-gray text-sm font-light">March 10, 2024</p>
+            </div>
+            <span
+              class="text-blue text-sm font-medium bg-bg-blueDark px-2.5 py-1.5 rounded-2xl"
+            >
+              SHIPPED
+            </span>
+          </div>
+          <div class="flex justify-between items-center mb-7">
+            <div class="flex items-center gap-2.5">
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1516035069371-29a1b244cc32.jpeg"
+                alt="shoes"
+              />
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1523275335684-37898b6baf30.jpeg"
+                alt="shoes"
+              />
+
+              <p class="text-text-grayLight">
+                2 items <span class="text-[#475569]"> • </span> Total: $199.98
+              </p>
+            </div>
+            <button
+              class="text-text-white bg-orange py-2 px-5 rounded-[10px] hover:bg-orangeDark cursor-pointer "
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="bg-bg-items border-[1px] border-border-100 w-full rounded-2xl h-40 py-5 px-5 hover:border-[1] hover:border-orange hover:duration-[0.2s] mb-4"
+        >
+          <div class="flex justify-between items-center mb-3.5">
+            <div>
+              <p class="text-text-white text-[16px] font-medium">
+                Order #12343
+              </p>
+              <p class="text-text-gray text-sm font-light">March 5, 2024</p>
+            </div>
+            <span
+              class="text-orange text-sm font-medium bg-bg-brown px-2.5 py-1.5 rounded-2xl"
+            >
+              PROCESSING
+            </span>
+          </div>
+          <div class="flex justify-between items-center mb-7">
+            <div class="flex items-center gap-2.5">
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1524678606370-a47ad25cb82a.jpeg"
+                alt="shoes"
+              />
+
+              <p class="text-text-grayLight">
+                1 items <span class="text-[#475569]"> • </span> Total: $99.99
+              </p>
+            </div>
+            <button
+              class="text-text-white bg-orange py-2 px-5 rounded-[10px] hover:bg-orangeDark cursor-pointer "
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="bg-bg-items border-[1px] border-border-100 w-full rounded-2xl h-40 py-5 px-5 hover:border-[1] hover:border-orange hover:duration-[0.2s] mb-4"
+        >
+          <div class="flex justify-between items-center mb-3.5">
+            <div>
+              <p class="text-text-white text-[16px] font-medium">
+                Order #12341
+              </p>
+              <p class="text-text-gray text-sm font-light">February 20, 2024</p>
+            </div>
+            <span
+              class="text-red text-sm font-medium bg-bg-redDark px-2.5 py-1.5 rounded-2xl"
+            >
+              CANCELLED
+            </span>
+          </div>
+          <div class="flex justify-between items-center mb-7">
+            <div class="flex items-center gap-2.5">
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1542291026-7eec264c27ff.jpeg"
+                alt="shoes"
+              />
+              <img
+                class="w-[60px] h-[60px] rounded-[10px]"
+                src="public/photo-1572635196237-14b3f281503f.jpeg"
+                alt="shoes"
+              />
+
+              <p class="text-text-grayLight">
+                2 items <span class="text-[#475569]"> • </span>Total: $149.98
+              </p>
+            </div>
+            <button
+              class="text-text-white bg-orange py-2 px-5 rounded-[10px] hover:bg-orangeDark cursor-pointer"
+            >
+              View Details
+            </button>
           </div>
         </div>
       </section>
